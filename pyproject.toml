@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fincontagion"
+version = "0.2.0"
+description = "Readable financial contagion library from market data to portfolio analytics"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "FinContagion Contributors" },
+]
+keywords = ["finance", "contagion", "sir", "risk", "portfolio", "systemic-risk"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "yfinance>=0.2.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/fincontagion"
+Repository = "https://github.com/your-username/fincontagion"
+Issues = "https://github.com/your-username/fincontagion/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+examples = ["yfinance>=0.2.40"]
+full = [
+    "networkx>=3.0",
+    "cvxpy>=1.4",
+    "plotly>=5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fincontagion*"]

@@ -1,0 +1,68 @@
+================================================================================
+  FINANCIAL CONTAGION AI AGENT - FULL ANALYSIS REPORT
+  Generated: 2026-03-27 10:23:52
+================================================================================
+
+1. UNIVERSE
+   Firms analysed : 76
+   Sample period  : 2007-01-01 -> 2024-12-31
+
+2. NETWORK STRUCTURE
+   tail_dependence          :    442 edges  (density=0.155)
+   sector                   :    352 edges  (density=0.124)
+   geography                :  2,227 edges  (density=0.781)
+   global                   :  2,850 edges  (density=1.000)
+
+3. TAIL DEPENDENCE (EVT)
+   Mean pairwise lambda : 0.3155
+   Median (nonzero)     : 0.3176
+   Max lambda           : 0.6781
+
+4. CRISIS PREDICTION RESULTS
+
+   -- GFC_2008 --
+   MAE          : 0.0289
+   Correlation  : nan
+   Gamma        : 0.1861
+   beta_tail_dependence     : 0.0000
+   beta_sector              : 0.0060
+   beta_geography           : 0.0018
+   beta_global              : 0.0043
+
+   -- EuroDebt_2011 --
+   MAE          : 0.0000
+   Correlation  : nan
+   Gamma        : 0.1000
+   beta_tail_dependence     : 0.0500
+   beta_sector              : 0.0500
+   beta_geography           : 0.0500
+   beta_global              : 0.0500
+
+   -- COVID_2020 --
+   MAE          : 0.0000
+   Correlation  : nan
+   Gamma        : 0.1000
+   beta_tail_dependence     : 0.0500
+   beta_sector              : 0.0500
+   beta_geography           : 0.0500
+   beta_global              : 0.0500
+
+   -- RussiaUkraine_2022 --
+   MAE          : 0.0000
+   Correlation  : nan
+   Gamma        : 0.1000
+   beta_tail_dependence     : 0.0500
+   beta_sector              : 0.0500
+   beta_geography           : 0.0500
+   beta_global              : 0.0500
+
+5. KEY FINDINGS
+   Best prediction     : EuroDebt_2011 (MAE=0.0000)
+   Dominant channel    : tail_dependence (beta=0.0500)
+
+6. LIMITATIONS
+   Price-only data; no interbank or balance-sheet linkages.
+   Static network; edges do not evolve during crises.
+   No reinfection; SIR state is absorbing at R.
+
+================================================================================
