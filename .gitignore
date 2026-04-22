@@ -19,6 +19,7 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+testing_cf.ipynb
 
 # Testing / coverage
 .pytest_cache/
